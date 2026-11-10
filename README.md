@@ -1,16 +1,17 @@
 <h1 align="center">Hey there! I'm Gyanendra Singh 👋</h1>
 
 <p align="center">
-  <em>A passionate developer & creator from India 🇮🇳</em>
+  <em>Developer from India 🇮🇳 building web apps and AI agents</em>
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-- 🔭 Currently building **[Creator Adda](https://github.com/Gyanendra66/creator-adda)** — a marketplace for creative professionals
-- 🌱 Learning **React**, **TypeScript**, **Three.js**, and **Firebase**
-- 💬 Ask me about **Web Development**, **React**, or **Creative Tech**
+- 🔭 Building **[Creator Adda](https://github.com/Gyanendra66/creator-adda)** — a marketplace for creative professionals
+- 🤖 Building **[rashan-order](https://github.com/Gyanendra66/rashan-order)** — a Claude skill that keeps a household grocery list and orders it from Blinkit, with UPI payment after final confirmation
+- 🌱 Learning **React**, **TypeScript**, **Three.js**, **Firebase**, and **AI agent development**
+- 💬 Ask me about **Web Development**, **React**, **AI agents**, or **Creative Tech**
 - 📫 Reach me at **gyanendrasingh1066@gmail.com**
 
 ---
@@ -24,6 +25,7 @@
 ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -32,11 +34,12 @@
 
 ---
 
-### 📌 Featured Project
+### 📌 Featured Projects
 
-<a href="https://github.com/Gyanendra66/creator-adda">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Gyanendra66&repo=creator-adda&theme=tokyonight" />
-</a>
+| Project | What it is | Stack |
+|---|---|---|
+| **[Creator Adda](https://github.com/Gyanendra66/creator-adda)** | Marketplace for creative professionals | React, TypeScript, Firebase |
+| **[rashan-order](https://github.com/Gyanendra66/rashan-order)** [![tests](https://github.com/Gyanendra66/rashan-order/actions/workflows/test.yml/badge.svg)](https://github.com/Gyanendra66/rashan-order/actions/workflows/test.yml) | Claude skill: grocery list → Blinkit cart → UPI payment with final confirmation, on a schedule | Python, Claude skills |
 
 ---
 
@@ -44,7 +47,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Gyanendra66&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gyanendra66&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=Gyanendra66&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
